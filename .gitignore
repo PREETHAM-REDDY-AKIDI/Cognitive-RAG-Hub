@@ -1,0 +1,32 @@
+# ── Python ─────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Secrets / Environment ───────────────────────────────────────
+.env
+*.env
+
+# ── Vector store & user data ────────────────────────────────────
+chroma_db_hf/
+uploads/
+backend/conversations.db
+
+# ── macOS ───────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+
+# ── Node / Next.js ──────────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# ── Logs ────────────────────────────────────────────────────────
+*.log
+npm-debug.log*

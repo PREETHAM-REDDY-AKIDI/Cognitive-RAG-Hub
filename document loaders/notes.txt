@@ -1,0 +1,5 @@
+Hi, my name is Preetham Reddy, and I am passionate about software development and artificial intelligence.
+
+
+I enjoy building projects using Python, machine learning, and modern AI technologies such as RAG systems.
+I am continuously learning and exploring new technologies to improve my problem-solving and development skills.

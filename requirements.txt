@@ -1,0 +1,91 @@
+# Core RAG Framework
+langchain
+langchain-community
+langchain-core
+
+# OpenAI
+openai
+langchain-openai
+
+# Mistral AI
+mistralai
+
+# Embeddings
+sentence-transformers
+tiktoken
+
+# Vector Database
+chromadb
+
+# Document Loaders
+pypdf
+pdfplumber
+unstructured
+python-docx
+docx2txt
+pandas
+openpyxl
+
+# Text Splitting
+nltk
+
+# API Framework
+fastapi
+uvicorn
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests
+requests
+httpx
+
+# Tokenization
+tiktoken
+
+# Data Validation
+pydantic
+
+# RAG Evaluation
+ragas
+datasets
+
+# Logging & Monitoring
+loguru
+
+# Async Support
+aiofiles
+
+# Utilities
+numpy
+scikit-learn
+
+# Optional OCR
+pytesseract
+Pillow
+
+# Optional Web Scraping
+beautifulsoup4
+lxml
+
+# Optional UI
+streamlit
+
+# Optional LangSmith Tracing
+langsmith
+
+# Optional Hybrid Search
+rank-bm25
+
+# Optional Reranking
+sentence-transformers
+cohere
+
+# Optional Graph RAG
+networkx
+
+# Optional Caching
+redis
+
+# Optional Database
+sqlalchemy
